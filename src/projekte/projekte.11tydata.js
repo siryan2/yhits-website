@@ -1,3 +1,3 @@
 export default {
-	"layout": "layouts/project.njk"
+  layout: 'layouts/project.njk'
 };

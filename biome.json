@@ -7,9 +7,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": [
-      "src/**/*.{js,ts}"
-    ]
+    "includes": ["**/*.{js,ts}", "!_tmp"]
   },
   "formatter": {
     "enabled": true,
